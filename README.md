@@ -1,8 +1,8 @@
 # Sunpetal Valley
 
-[![Sunpetal Valley](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/Indodegen/sunpetal-valley-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Reward](https://make.fun/badge/best-gardening-game-20261201-2200/Indodegen/sunpetal-valley-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Indodegen/sunpetal-valley-best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Indodegen/sunpetal-valley-best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
 Cozy 2D gardening game for the make.fun bounty "Make the best gardening game".
 
